@@ -1,0 +1,141 @@
+{
+  "patients": [
+    {
+      "id": "1",
+      "uhid": "UHID-1001",
+      "firstName": "John",
+      "lastName": "Doe",
+      "dob": "1985-05-15",
+      "gender": "Male",
+      "primaryMobile": "9876543210",
+      "address": "123 Main St",
+      "allergies": [
+        "Penicillin",
+        "Peanuts"
+      ],
+      "bloodGroup": "O+",
+      "consultations": [
+        {
+          "id": "c1",
+          "date": "2025-01-20T10:30:00Z",
+          "complaints": "Severe headache and fever for 2 days. Sensitivity to light.",
+          "history": "Known case of migraine. Last episode 3 months ago.",
+          "examination": "Temp 101F, Pulse 88bpm. BP 120/80. Neurological exam normal.",
+          "diagnosis": "Viral Fever with Migraine Trigger",
+          "prescription": [
+            {
+              "drugName": "Paracetamol",
+              "dose": "650mg",
+              "frequency": "TID",
+              "duration": "3 days",
+              "instructions": "After food"
+            }
+          ],
+          "doctor": "Dr. Ajit Kumar"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "uhid": "UHID-1002",
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "dob": "1990-08-22",
+      "gender": "Female",
+      "primaryMobile": "9988776655",
+      "address": "456 Oak Ave",
+      "allergies": [
+        "Sulfa Drugs",
+        "Dust Mites"
+      ],
+      "bloodGroup": "A+",
+      "consultations": []
+    },
+    {
+      "id": "3",
+      "uhid": "UHID-1003",
+      "firstName": "Baby",
+      "lastName": "Kumar",
+      "dob": "2022-03-10",
+      "gender": "Male",
+      "primaryMobile": "9123456780",
+      "address": "789 Pine Rd",
+      "allergies": [
+        "Latex"
+      ],
+      "bloodGroup": "B+",
+      "consultations": []
+    },
+    {
+      "id": "4",
+      "uhid": "UHID-1004",
+      "firstName": "Oldman",
+      "lastName": "Singh",
+      "dob": "1945-11-20",
+      "gender": "Male",
+      "primaryMobile": "9800112233",
+      "address": "12 Village Colony",
+      "allergies": [
+        "Ibuprofen"
+      ],
+      "bloodGroup": "AB+",
+      "consultations": []
+    }
+  ],
+  "drugs": [
+    {
+      "id": "d1",
+      "name": "Paracetamol",
+      "category": "Analgesic",
+      "allergyWarning": "Avoid in hepatic impairment.",
+      "dosageGuidelines": {
+        "adult": "500-1000mg TID/QID",
+        "child": "15mg/kg TID",
+        "elderly": "500mg TID (Max 2g/day)",
+        "male": "Max 4g/day",
+        "female": "Max 4g/day"
+      }
+    },
+    {
+      "id": "d2",
+      "name": "Amoxicillin",
+      "category": "Antibiotic",
+      "allergyWarning": "Penicillin",
+      "dosageGuidelines": {
+        "adult": "500mg TID",
+        "child": "40mg/kg/day",
+        "elderly": "500mg BD",
+        "male": "Standard",
+        "female": "Standard"
+      }
+    },
+    {
+      "id": "d3",
+      "name": "Cetirizine",
+      "category": "Antihistamine",
+      "allergyWarning": "May cause drowsiness.",
+      "dosageGuidelines": {
+        "adult": "10mg OD",
+        "child": "2.5-5mg OD",
+        "elderly": "5mg OD",
+        "male": "Standard",
+        "female": "Standard"
+      }
+    },
+    {
+      "id": "d4",
+      "name": "Ibuprofen",
+      "category": "NSAID",
+      "allergyWarning": "Ibuprofen, Aspirin",
+      "dosageGuidelines": {
+        "adult": "400mg TID",
+        "child": "5-10mg/kg TID",
+        "elderly": "200mg BD",
+        "male": "Max 1.2g/day",
+        "female": "Max 1.2g/day"
+      }
+    }
+  ],
+  "queue": [],
+  "prescriptions": []
+}
